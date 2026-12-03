@@ -13,4 +13,4 @@ I like making AI that works under real constraints: offline, on cheap hardware, 
 
 **Tools I use:** Python, FastAPI, Flask, TypeScript, Next.js, LanceDB, Ollama, Whisper, SQL, Docker
 
-Looking for summer 2027 internships in software engineering and AI/ML.
+Looking for summer 2027 internships in software engineering and AI/ML. [LinkedIn](https://www.linkedin.com/in/amad-fareed/)
