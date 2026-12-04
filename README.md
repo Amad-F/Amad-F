@@ -2,7 +2,7 @@
 
 Second-year Computer Science student at Manchester Metropolitan University. Before that I worked as an AI Associate at atomcamp in Pakistan, building AI tools for clients.
 
-I like making AI that works under real constraints and provides measurable results to users
+I like making AI that works under real constraints and provides measurable benefits to users
 
 **Projects**
 
