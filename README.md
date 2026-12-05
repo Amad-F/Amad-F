@@ -1,8 +1,8 @@
 ### Hi, I'm Amad
 
-Second-year Computer Science student at Manchester Metropolitan University. Before that I worked as an AI Associate at atomcamp in Pakistan, building AI tools for clients.
+Second-year Computer Science student at Manchester Metropolitan University. Before that I worked as an AI Associate at atomcamp in Pakistan, building and piloting applied AI tools for a client and for internal teams.
 
-I like making AI that works under real constraints and provides measurable benefits to users
+I like making AI that works under real constraints and provides measurable benefits to users.
 
 **Projects**
 
